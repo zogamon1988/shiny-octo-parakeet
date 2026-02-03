@@ -1,0 +1,96 @@
+{
+  "$schema": "https://raw.githubusercontent.com/dotnet/core/refs/heads/release-index/release-notes/schemas/v1/dotnet-release-timeline-index.json",
+  "kind": "month",
+  "title": ".NET Month Timeline Index - March 2019",
+  "year": "2019",
+  "month": "03",
+  "date": "2019-03-12T00:00:00\u002B00:00",
+  "security": false,
+  "prev_month_date": "2019-02-12T00:00:00\u002B00:00",
+  "_links": {
+    "self": {
+      "href": "https://raw.githubusercontent.com/dotnet/core/refs/heads/release-index/release-notes/timeline/2019/03/index.json"
+    },
+    "prev-month": {
+      "href": "https://raw.githubusercontent.com/dotnet/core/refs/heads/release-index/release-notes/timeline/2019/02/index.json",
+      "title": "Previous month - February 2019"
+    },
+    "timeline": {
+      "href": "https://raw.githubusercontent.com/dotnet/core/refs/heads/release-index/release-notes/timeline/index.json",
+      "title": ".NET Release Timeline Index"
+    },
+    "year": {
+      "href": "https://raw.githubusercontent.com/dotnet/core/refs/heads/release-index/release-notes/timeline/2019/index.json",
+      "title": ".NET Year Timeline Index - 2019"
+    }
+  },
+  "_embedded": {
+    "patches": {
+      "3.0": {
+        "version": "3.0.0-preview3-27503-5",
+        "date": "2019-03-12T00:00:00\u002B00:00",
+        "year": "2019",
+        "month": "03",
+        "security": false,
+        "support_phase": "preview",
+        "_links": {
+          "self": {
+            "href": "https://raw.githubusercontent.com/dotnet/core/refs/heads/release-index/release-notes/3.0/3.0.0-preview3-27503-5/index.json"
+          }
+        }
+      },
+      "2.2": {
+        "version": "2.2.3",
+        "date": "2019-03-12T00:00:00\u002B00:00",
+        "year": "2019",
+        "month": "03",
+        "security": false,
+        "support_phase": "active",
+        "_links": {
+          "self": {
+            "href": "https://raw.githubusercontent.com/dotnet/core/refs/heads/release-index/release-notes/2.2/2.2.3/index.json"
+          }
+        }
+      },
+      "2.1": {
+        "version": "2.1.9",
+        "date": "2019-03-12T00:00:00\u002B00:00",
+        "year": "2019",
+        "month": "03",
+        "security": false,
+        "support_phase": "active",
+        "_links": {
+          "self": {
+            "href": "https://raw.githubusercontent.com/dotnet/core/refs/heads/release-index/release-notes/2.1/2.1.9/index.json"
+          }
+        }
+      },
+      "1.1": {
+        "version": "1.1.12",
+        "date": "2019-03-12T00:00:00\u002B00:00",
+        "year": "2019",
+        "month": "03",
+        "security": false,
+        "support_phase": "active",
+        "_links": {
+          "self": {
+            "href": "https://raw.githubusercontent.com/dotnet/core/refs/heads/release-index/release-notes/1.1/1.1.12/index.json"
+          }
+        }
+      },
+      "1.0": {
+        "version": "1.0.15",
+        "date": "2019-03-12T00:00:00\u002B00:00",
+        "year": "2019",
+        "month": "03",
+        "security": false,
+        "support_phase": "active",
+        "_links": {
+          "self": {
+            "href": "https://raw.githubusercontent.com/dotnet/core/refs/heads/release-index/release-notes/1.0/1.0.15/index.json"
+          }
+        }
+      }
+    }
+  }
+}

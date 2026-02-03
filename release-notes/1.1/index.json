@@ -1,0 +1,121 @@
+{
+  "$schema": "https://raw.githubusercontent.com/dotnet/core/refs/heads/release-index/release-notes/schemas/v1/dotnet-release-version-index.json",
+  "kind": "major",
+  "title": ".NET Major Release Index - Core 1.1",
+  "target_framework": "netcoreapp1.1",
+  "latest_patch": "1.1.13",
+  "latest_patch_date": "2019-05-14T00:00:00\u002B00:00",
+  "latest_security_patch": "1.1.13",
+  "latest_security_patch_date": "2019-05-14T00:00:00\u002B00:00",
+  "release_type": "lts",
+  "support_phase": "eol",
+  "supported": false,
+  "ga_date": "2016-11-16T00:00:00\u002B00:00",
+  "eol_date": "2019-06-27T00:00:00\u002B00:00",
+  "_links": {
+    "self": {
+      "href": "https://raw.githubusercontent.com/dotnet/core/refs/heads/release-index/release-notes/1.1/index.json"
+    },
+    "latest-month": {
+      "href": "https://raw.githubusercontent.com/dotnet/core/refs/heads/release-index/release-notes/timeline/2019/05/index.json",
+      "title": "Latest month - May 2019"
+    },
+    "latest-patch": {
+      "href": "https://raw.githubusercontent.com/dotnet/core/refs/heads/release-index/release-notes/1.1/1.1.13/index.json",
+      "title": "Latest patch - 1.1.13"
+    },
+    "latest-security-disclosures": {
+      "href": "https://raw.githubusercontent.com/dotnet/core/refs/heads/release-index/release-notes/timeline/2019/05/index.json",
+      "title": "Latest security disclosures - May 2019"
+    },
+    "latest-security-month": {
+      "href": "https://raw.githubusercontent.com/dotnet/core/refs/heads/release-index/release-notes/timeline/2019/05/index.json",
+      "title": "Latest security month - May 2019"
+    },
+    "latest-security-patch": {
+      "href": "https://raw.githubusercontent.com/dotnet/core/refs/heads/release-index/release-notes/1.1/1.1.13/index.json",
+      "title": "Latest security patch - 1.1.13"
+    },
+    "manifest": {
+      "href": "https://raw.githubusercontent.com/dotnet/core/refs/heads/release-index/release-notes/1.1/manifest.json",
+      "title": "Manifest - .NET 1.1"
+    },
+    "root": {
+      "href": "https://raw.githubusercontent.com/dotnet/core/refs/heads/release-index/release-notes/index.json",
+      "title": ".NET Release Index"
+    }
+  },
+  "_embedded": {
+    "patches": [
+      {
+        "version": "1.1.13",
+        "date": "2019-05-14T00:00:00\u002B00:00",
+        "year": "2019",
+        "month": "05",
+        "security": true,
+        "support_phase": "maintenance",
+        "_links": {
+          "self": {
+            "href": "https://raw.githubusercontent.com/dotnet/core/refs/heads/release-index/release-notes/1.1/1.1.13/index.json"
+          },
+          "month": {
+            "href": "https://raw.githubusercontent.com/dotnet/core/refs/heads/release-index/release-notes/timeline/2019/05/index.json"
+          },
+          "security-disclosures": {
+            "href": "https://raw.githubusercontent.com/dotnet/core/refs/heads/release-index/release-notes/timeline/2019/05/index.json"
+          },
+          "cve-json": {
+            "href": "https://raw.githubusercontent.com/dotnet/core/refs/heads/release-index/release-notes/timeline/2019/05/cve.json",
+            "type": "application/json"
+          }
+        }
+      },
+      {
+        "version": "1.1.12",
+        "date": "2019-03-12T00:00:00\u002B00:00",
+        "year": "2019",
+        "month": "03",
+        "security": true,
+        "support_phase": "maintenance",
+        "_links": {
+          "self": {
+            "href": "https://raw.githubusercontent.com/dotnet/core/refs/heads/release-index/release-notes/1.1/1.1.12/index.json"
+          },
+          "month": {
+            "href": "https://raw.githubusercontent.com/dotnet/core/refs/heads/release-index/release-notes/timeline/2019/03/index.json"
+          },
+          "security-disclosures": {
+            "href": "https://raw.githubusercontent.com/dotnet/core/refs/heads/release-index/release-notes/timeline/2019/03/index.json"
+          },
+          "cve-json": {
+            "href": "https://raw.githubusercontent.com/dotnet/core/refs/heads/release-index/release-notes/timeline/2019/03/cve.json",
+            "type": "application/json"
+          }
+        }
+      },
+      {
+        "version": "1.1.11",
+        "date": "2019-02-12T00:00:00\u002B00:00",
+        "year": "2019",
+        "month": "02",
+        "security": true,
+        "support_phase": "maintenance",
+        "_links": {
+          "self": {
+            "href": "https://raw.githubusercontent.com/dotnet/core/refs/heads/release-index/release-notes/1.1/1.1.11/index.json"
+          },
+          "month": {
+            "href": "https://raw.githubusercontent.com/dotnet/core/refs/heads/release-index/release-notes/timeline/2019/02/index.json"
+          },
+          "security-disclosures": {
+            "href": "https://raw.githubusercontent.com/dotnet/core/refs/heads/release-index/release-notes/timeline/2019/02/index.json"
+          },
+          "cve-json": {
+            "href": "https://raw.githubusercontent.com/dotnet/core/refs/heads/release-index/release-notes/timeline/2019/02/cve.json",
+            "type": "application/json"
+          }
+        }
+      }
+    ]
+  }
+}

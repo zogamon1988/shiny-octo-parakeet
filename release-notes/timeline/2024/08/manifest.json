@@ -1,0 +1,20 @@
+{
+  "$schema": "https://raw.githubusercontent.com/dotnet/core/release-index/release-notes/schemas/v1/dotnet-release-manifest.json",
+  "kind": "manifest",
+  "title": "Manifest - August 2024",
+  "_links": {
+    "self": {
+      "href": "https://raw.githubusercontent.com/dotnet/core/release-index/release-notes/timeline/2024/08/manifest.json"
+    },
+    "cve-html": {
+      "href": "https://github.com/dotnet/core/blob/main/release-notes/timeline/2024/08/cve.md",
+      "title": "CVE records (HTML) - August 2024",
+      "type": "text/html"
+    },
+    "cve-markdown": {
+      "href": "https://raw.githubusercontent.com/dotnet/core/release-index/release-notes/timeline/2024/08/cve.md",
+      "title": "CVE records - August 2024",
+      "type": "application/markdown"
+    }
+  }
+}
